@@ -1,6 +1,6 @@
 # my-profile
-name:
-Mohammed Sabah Hasan
+name: <br>
+Mohammed Sabah Hasan <br>
 skills:
 HTML,CSS 
 contact:
