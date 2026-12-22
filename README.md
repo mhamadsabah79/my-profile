@@ -1,7 +1,7 @@
 # my-profile
-name: <br>
+name: 
 Mohammed Sabah Hasan <br>
-skills: <br>
+skills: 
 HTML,CSS <br>
-contact: <br>
-mhamadsabah334@gmail.com
+contact: 
+<p>mhamadsabah334@gmail.com</p>
